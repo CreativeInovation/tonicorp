@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tonicorp</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f5f9;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(90deg, #0057a3, #0077cc);
+    color: white;
+    padding: 25px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    font-size: 42px;
+    font-weight: 500;
+}
+
+svg {
+    width: 70px;
+    height: 70px;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: #003f7d;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 25px;
+}
+
+.box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== HISTORIA ===== */
+.historia p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* ===== INFOGRAFÍA ORGANIZACIONAL ===== */
+.org-container {
+    text-align: center;
+}
+
+.org-gerente {
+    border: 3px solid #1f5eff;
+    border-radius: 20px;
+    display: inline-block;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #f0f4ff;
+}
+
+.arrow {
+    font-size: 40px;
+    color: #1f5eff;
+    margin: 10px 0;
+}
+
+.org-row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.org-box {
+    border: 3px solid #1f5eff;
+    border-radius: 20px;
+    width: 230px;
+    padding: 15px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.org-icon {
+    font-size: 40px;
+}
+
+/* ===== PRODUCTOS ===== */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+}
+
+.producto {
+    background-color: #e9f1fb;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.producto:hover {
+    transform: scale(1.03);
+}
+
+.producto span {
+    font-size: 50px;
+    display: block;
+}
+
+.detalle {
+    display: none;
+    margin-top: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #003f7d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="logo">
+            <svg viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="45" fill="white"/>
+                <path d="
+                    M50 25
+                    a6 6 0 1 0 0.1 0
+                    M45 35
+                    l-8 18
+                    l8 4
+                    l6 -12
+                    l6 12
+                    l8 -4
+                    l-8 -18
+                    z
+                " fill="#2f3e8f"/>
+            </svg>
+            <div class="logo-text">Tonicorp</div>
+        </div>
+    </div>
+    <p style="text-align:center;">Empresa líder en alimentos y bebidas</p>
+</header>
+
+<nav>
+    <a href="#historia">Historia</a>
+    <a href="#estructura">Estructura</a>
+    <a href="#productos">Productos</a>
+</nav>
+
+<!-- ===== HISTORIA ===== -->
+<section id="historia">
+<div class="box historia">
+<h2>Historia de Tonicorp</h2>
+
+<p>
+Tonicorp es una empresa ecuatoriana que tiene su origen en 1978 con la creación
+de Industrias Lácteas TONI. Desde sus inicios, la empresa se enfocó en ofrecer
+alimentos nutritivos y de alta calidad, especialmente productos lácteos.
+</p>
+
+<p>
+A lo largo de los años, Tonicorp fortaleció su relación con miles de ganaderos
+ecuatorianos, impulsando el desarrollo del sector agropecuario y garantizando
+materias primas de calidad. Gracias a la innovación y mejora continua de sus
+procesos, la empresa logró expandirse a nivel nacional.
+</p>
+
+<p>
+Actualmente, Tonicorp es reconocida por su compromiso con la nutrición, la
+sostenibilidad, la responsabilidad social y la eficiencia en la producción y
+distribución de alimentos.
+</p>
+
+</div>
+</section>
+
+<!-- ===== ESTRUCTURA INFOGRÁFICA ===== -->
+<section id="estructura">
+<div class="box">
+<h2>Estructura Organizacional (Infografía)</h2>
+
+<div class="org-container">
+
+    <div class="org-gerente">
+        <div class="org-icon">👤</div>
+        <b>Gerente General</b>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="org-row">
+        <div class="org-box">
+            <div class="org-icon">🏭</div>
+            <b>Producción</b>
+            <p>Procesamiento y control de calidad</p>
+        </div>
+
+        <div class="org-box">
+            <div class="org-icon">🛒</div>
+            <b>Ventas</b>
+            <p>Distribución y comercialización</p>
+        </div>
+
+        <div class="org-box">
+            <div class="org-icon">💰</div>
+            <b>Finanzas</b>
+            <p>Presupuesto y control económico</p>
+        </div>
+
+        <div class="org-box">
+            <div class="org-icon">🚚</div>
+            <b>Logística</b>
+            <p>Transporte y cadena de frío</p>
+        </div>
+
+        <div class="org-box">
+            <div class="org-icon">👥</div>
+            <b>Recursos Humanos</b>
+            <p>Contratación y capacitación</p>
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- ===== PRODUCTOS ===== -->
+<section id="productos">
+<div class="box">
+<h2>Productos</h2>
+
+<div class="productos">
+
+<div class="producto" onclick="toggle(this)">
+    <span>🥛</span>Leche
+    <div class="detalle">Entera, light, deslactosada<br>Precio: $1.10 – $1.50</div>
+</div>
+
+<div class="producto" onclick="toggle(this)">
+    <span>🍶</span>Yogur
+    <div class="detalle">Natural, frutal, griego<br>Precio: $0.80 – $2.00</div>
+</div>
+
+<div class="producto" onclick="toggle(this)">
+    <span>🧀</span>Quesos
+    <div class="detalle">Fresco, mozzarella, rallado<br>Precio: $2.50 – $6.00</div>
+</div>
+
+<div class="producto" onclick="toggle(this)">
+    <span>🍦</span>Helados
+    <div class="detalle">Paletas y cremosos<br>Precio: $1.00 – $4.00</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Tonicorp – https://www.tonicorp.com/</p>
+</footer>
+
+<script>
+function toggle(card) {
+    const detail = card.querySelector(".detalle");
+    detail.style.display = detail.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
